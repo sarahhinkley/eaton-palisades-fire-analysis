@@ -9,15 +9,17 @@
 </p>
 
 ## About 
-This repository houses the analysis for Homework 4 in EDS 220: Working with Environmental Datasets. The analysis visualizes the Eaton and Palisades fires from January 2025 through true color imagery and false color imagery. It uses one Landsat dataset that was clipped to show part of LA County surrounding the fire perimeters and two other datasets containing the fire perimeters.
+On January 7, 2025, the Eaton and Palisades fires began and burned through different areas of Los Angeles County, destroying thousands of homes and leaving communities struggling in the aftermath. This analysis examines both fires from two perspectives. Part 1 uses a Landsat 8 image captured on February 23, 2025, to map the burn scars of each fire using false color imagery. Part 2 combines the fire perimeters with the Environmental Justice Index (EJI) to explore the social dimensions of the fires, looking at how the percentage of the population below 200% of the poverty line differs within the two fire perimeters.
 
 ## Repository Overview
-- `hwk4-task2-false-color-hinkley.ipynb`: Jupyter notebook containing all code, maps, and written interpretation.
+- `fire-analysis.ipynb`: Jupyter notebook containing all code, maps, and written interpretation for blog post.
+- `hwk4-task2-false-color-hinkley.ipynb`: Jupyter notebook containing all code, maps, and written interpretation for preliminary false color and true color imagery exploration.
 - `data/`: All data used in the analysis. This folder is listed in .gitignore.
 
 ```
-eds220-hwk4
+eaton-palisades-fire-analysis
 ├── README.md
+├── fire-analysis.ipynb
 ├── hwk4-task2-false-color-hinkley.ipynb
 └── .gitignore
 ```
@@ -27,11 +29,16 @@ eds220-hwk4
 
 - **Fire perimeters:** Dissolved fire perimeters for the 2025 Palisades and Eaton fires from the County of Los Angeles.
 
+- **Environmental Justice Index (EJI):** Tool produced by the Centers for Disease Control and Prevention (CDC) and the Agency for Toxic Substances and Disease Registry (ATSDR) that measures the cumulative impacts of environmental burden on human health and health equity at the census tract level. In this analysis, we use California data collected in 2024 and focused on social vulnerability variables (like racial and ethnic minority status, socioeconomic status, household characteristics, and housing type).
+
 ## Author
 Sarah A. Hinkley: [GitHub Profile](https://github.com/sarahhinkley)
 
 ## References
 
-County of Los Angeles. (2025). Palisades and Eaton Dissolved Fire Perimeters (2025)[GIS Dataset]. County of Los Angeles. https://data.lacounty.gov/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about
+Centers for Disease Control and Prevention & Agency for Toxic Substances and Disease Registry. (2024). *Environmental Justice Index*. https://www.atsdr.cdc.gov/place-health/php/eji/index.html.
 
-Landsat Collection 2 Level-2. Landsat 8[Dataset]. Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+County of Los Angeles. (2025). *Palisades and Eaton Dissolved Fire Perimeters (2025)* County of Los Angeles. https://data.lacounty.gov/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about
+
+U.S. Geological Survey. *Landsat 8 Collection 2 Level-2* Accessed via Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+
