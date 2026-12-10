@@ -1,6 +1,12 @@
 # Visualizing the January 2025 Palisades and Eaton Fires
 
-<img width="2000" height="1334" alt="palisades_fire" src="https://github.com/user-attachments/assets/813863c5-656b-4c9e-b5b6-a668d742aa6d" />
+<p align="center">
+  <img width="2000" height="1334" alt="palisades_fire" src="https://github.com/user-attachments/assets/813863c5-656b-4c9e-b5b6-a668d742aa6d">
+  <br>
+  <em>High winds on January 7, 2025, send the Palisades Fire ravaging through a Pacific Palisades neighborhood.</em>
+  <br>
+  <a href="https://www.theatlantic.com/photo/2025/01/photos-palisades-fire-los-angeles-california/681241/">Source: The Atlantic</a>
+</p>
 
 ## About 
 This repository houses the analysis for Homework 4 in EDS 220: Working with Environmental Datasets. The analysis visualizes the Eaton and Palisades fires from January 2025 through true color imagery and false color imagery. It uses one Landsat dataset that was clipped to show part of LA County surrounding the fire perimeters and two other datasets containing the fire perimeters.
