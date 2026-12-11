@@ -40,5 +40,9 @@ Centers for Disease Control and Prevention & Agency for Toxic Substances and Dis
 
 County of Los Angeles. (2025). *Palisades and Eaton Dissolved Fire Perimeters (2025)* County of Los Angeles. https://data.lacounty.gov/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about
 
+Czachor, Emily Mae. (2025). *Images show Palisades Fire in Los Angeles and other Southern California blazes* https://www.cbsnews.com/news/palisades-fire-los-angeles-california-blazes-images/
+
+Taylor, Alan. (2025). *Photos: The Palisades Fire Scorches Parts of Los Angeles* https://www.theatlantic.com/photo/2025/01/photos-palisades-fire-los-angeles-california/681241/
+
 U.S. Geological Survey. *Landsat 8 Collection 2 Level-2* Accessed via Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
 
