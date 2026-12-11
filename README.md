@@ -13,14 +13,14 @@ On January 7, 2025, the Eaton and Palisades fires began and burned through diffe
 
 ## Repository Overview
 - `fire-analysis.ipynb`: Jupyter notebook containing all code, maps, and written interpretation for blog post.
-- `hwk4-task2-false-color-hinkley.ipynb`: Jupyter notebook containing all code, maps, and written interpretation for preliminary false color and true color imagery exploration.
+- `false-color-imagery.ipynb`: Jupyter notebook containing earlier exploratory work creating false color imagery of the burn scars. Kept for reference, but the complete analysis is in `fire-analysis.ipynb`. 
 - `data/`: All data used in the analysis. This folder is listed in .gitignore.
 
 ```
 eaton-palisades-fire-analysis
 ├── README.md
 ├── fire-analysis.ipynb
-├── hwk4-task2-false-color-hinkley.ipynb
+├── false-color-imagery.ipynb
 └── .gitignore
 ```
 ## About the Data
@@ -40,9 +40,9 @@ Centers for Disease Control and Prevention & Agency for Toxic Substances and Dis
 
 County of Los Angeles. (2025). *Palisades and Eaton Dissolved Fire Perimeters (2025)* County of Los Angeles. https://data.lacounty.gov/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about
 
-Czachor, Emily Mae. (2025). *Images show Palisades Fire in Los Angeles and other Southern California blazes* https://www.cbsnews.com/news/palisades-fire-los-angeles-california-blazes-images/
+Czachor, Emily Mae. (2025, January 9). *Images show Palisades Fire in Los Angeles and other Southern California blazes*. CBS News. https://www.cbsnews.com/news/palisades-fire-los-angeles-california-blazes-images/
 
-Taylor, Alan. (2025). *Photos: The Palisades Fire Scorches Parts of Los Angeles* https://www.theatlantic.com/photo/2025/01/photos-palisades-fire-los-angeles-california/681241/
+Taylor, Alan. (2025, January 8). *Photos: The Palisades Fire Scorches Parts of Los Angeles*. The Atlantic. https://www.theatlantic.com/photo/2025/01/photos-palisades-fire-los-angeles-california/681241/
 
 U.S. Geological Survey. *Landsat 8 Collection 2 Level-2* Accessed via Microsoft Planetary Computer. https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
 
